@@ -1,0 +1,36 @@
+{
+  "name": "china-eu-freight-calculators",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript calculators for EU import duty & VAT/EUSt (Regulation (EU) 2026/382 post-July 2026 rules) and CBM / volumetric chargeable weight for China-to-Europe freight.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./eu-duty": "./src/eu-duty.ts",
+    "./cbm": "./src/cbm.ts"
+  },
+  "scripts": {
+    "test": "node --test test/calculators.test.mjs"
+  },
+  "keywords": [
+    "eu-customs",
+    "zollrechner",
+    "eust",
+    "import-duty",
+    "vat-calculator",
+    "ioss",
+    "cbm-calculator",
+    "volumetric-weight",
+    "chargeable-weight",
+    "freight-forwarding",
+    "china-germany",
+    "ddp"
+  ],
+  "homepage": "https://shenmaship.com/de/tools/eu-import-duty-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yy-dev7/china-eu-freight-calculators.git"
+  },
+  "author": "Shenma Fastship (Shenzhen Shenma Fastship Supply Chain Co., Ltd.)",
+  "license": "MIT"
+}
